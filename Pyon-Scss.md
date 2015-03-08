@@ -8,7 +8,7 @@ In the Python language, it also offers similar offering:pyScss.If you use Django
 
 ### Take action
 
-1. Install the modules
+* Install the modules
 
 
 ```
@@ -18,7 +18,7 @@ pip install django-compressor
 pip install django
 ```
 
-2. Code Snippets
+* Code Snippets
 
 ```
 {% load compress %}
